@@ -55,7 +55,7 @@ This project addresses the following business questions:
 
 ---
 
-## 📂 Dataset Descriptio
+## 📂 Dataset Description
 The dataset is organized into the following files:
 
 | Dataset | Description |
